@@ -1,0 +1,17 @@
+directories:
+  output: release
+  buildResources: build
+appId: com.galaxyforge.simulator
+productName: Galaxy Forge
+files:
+  - filter:
+      - dist/**/*
+      - electron/**/*
+win:
+  target: nsis
+linux:
+  target:
+    - AppImage
+    - deb
+  category: Science
+electronVersion: 31.7.7
